@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Founders Grotesk X-Condensed";
+  src: url("./assets/Founders_Grotesk/FoundersGroteskXCond-Bold.otf")
+    format("opentype");
+  font-weight: bold;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Founders Grotesk X-Condensed";
+  src: url("./assets/Founders_Grotesk/FoundersGroteskXCond-Lt.otf")
+    format("opentype");
+  font-weight: 300;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "NeueMontreal";
+  src: url("./assets/Neue_Montreal/NeueMontreal-Regular.otf") 
+    format("opentype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+.font-neue-montreal {
+  font-family: "NeueMontreal", sans-serif;
+}
+
