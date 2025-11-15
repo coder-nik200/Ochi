@@ -1,17 +1,27 @@
-<<<<<<< HEAD
 # Ochi
-# Ochi
-=======
-# React + Vite
+🌟 Ochi — Presentation Design Agency
+We turn your ideas into powerful visual stories.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Great presentations don’t just share information — they influence, inspire, and move people into action.
+At Ochi, we craft stunning, high-impact presentations that elevate your message and help you stand out.
 
-Currently, two official plugins are available:
+🚀 What We Do
+✔ Custom Presentation Design (Pitch decks, Business decks)
+✔ Investor Pitch Decks
+✔ Company Profile Presentations
+✔ Marketing & Sales Decks
+✔ UI/UX Style Slide Design
+✔ Data Visualization & Infographics
+✔ Brand-Focused Slides for Any Industry
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+🎨 Why Choose Ochi?
+✨ Designs built for clarity, storytelling, and impact
+✨ Professional layouts that match your brand identity
+✨ Fast delivery with top-tier visual quality
+✨ Perfect for startups, agencies, corporates, and creators
+✨ 100% tailored to your goals and audience
 
-## Expanding the ESLint configuration
+💡 Make Every Slide Count
+With Ochi, your presentation becomes more than slides —
+it becomes a story that persuades.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
->>>>>>> 424aacc72d36297ddbdaa10ee429e1fe13cd652c
