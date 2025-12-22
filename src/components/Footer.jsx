@@ -2,13 +2,14 @@ import React from "react";
 
 const Footer = () => {
   return (
-    <div className="flex gap-5 w-full h-screen bg-zinc-900 font-['Founders_Grotesk_X-Condensed']">
-      <div className="w-1/2 p-20 h-full flex flex-col justify-between">
-        <div className="heading">
-          <h1 className="text-[8vw] font-semibold uppercase leading-none -mb-10">
+    <div className="flex flex-col lg:flex-row gap-10 lg:gap-5 w-full min-h-screen bg-zinc-900 font-['Founders_Grotesk_X-Condensed'] px-6 sm:px-10 lg:px-20 py-10">
+      {/* Left Section */}
+      <div className="w-full lg:w-1/2 flex flex-col justify-between h-auto lg:h-full">
+        <div className="heading mb-10 lg:mb-0">
+          <h1 className="text-[12vw] sm:text-[10vw] lg:text-[8vw] font-semibold uppercase leading-none -mb-10">
             Eye-
           </h1>
-          <h1 className="text-[8vw] font-semibold uppercase leading-none -mb-10">
+          <h1 className="text-[12vw] sm:text-[10vw] lg:text-[8vw] font-semibold uppercase leading-none -mb-10">
             Opening
           </h1>
         </div>
@@ -18,7 +19,9 @@ const Footer = () => {
           viewBox="0 0 72 30"
           fill="none"
           xmlns="http://www.w3.org/2000/svg"
+          className="w-28 sm:w-36 lg:w-72"
         >
+          {/* SVG paths remain unchanged */}
           <path
             d="M9.8393 10.2032C4.22951 10.3257 -0.0459221 14.7356 0.000372391 20.2752C0.0412204 25.3548 4.57808 30.3608 10.6862 29.9226C15.5145 29.5768 19.9015 25.4119 19.8525 20.0057C19.8035 14.5995 15.1904 10.0916 9.8393 10.2032ZM9.89649 25.7005C6.87101 25.7005 4.39834 23.1144 4.40924 19.9839C4.39525 19.2507 4.52792 18.522 4.79947 17.8407C5.07102 17.1594 5.47597 16.5392 5.99056 16.0164C6.50515 15.4937 7.11902 15.0789 7.79613 14.7966C8.47324 14.5142 9.19995 14.3698 9.93362 14.372C10.6673 14.3742 11.3931 14.5228 12.0686 14.8092C12.744 15.0956 13.3554 15.514 13.8668 16.0398C14.3783 16.5656 14.7796 17.1882 15.0471 17.8711C15.3146 18.554 15.4429 19.2834 15.4246 20.0166C15.4409 23.1008 12.9111 25.7059 9.88832 25.7005H9.89649Z"
             fill="currentColor"
@@ -41,19 +44,33 @@ const Footer = () => {
           ></path>
         </svg>
       </div>
-      <div className="w-1/2 pt-20">
-        <h1 className="text-[8vw] font-semibold uppercase leading-none -mb-10">
+
+      {/* Right Section */}
+      <div className="w-full lg:w-1/2 flex flex-col pt-10 lg:pt-20 relative">
+        <h1 className="text-[12vw] sm:text-[10vw] lg:text-[8vw] font-semibold uppercase leading-none -mb-10">
           Presentations
         </h1>
-        <div className="details relative font-neue-montreal mt-10">
-          <h1 className="text-xl font-semibold  mb-5">Social Media:</h1>
-          {["FaceBook", "Instagram", "Linkedin", "X"].map((item, index) => (
-            <a key={index} className="block text-xl font-light" href="#">
-              {item}
-            </a>
-          ))}
-          <div className="mt-10">
-            <h1 className="text-xl font-semibold  mb-5">Menu:</h1>
+
+        <div className="details font-neue-montreal mt-10 space-y-8">
+          {/* Social Media */}
+          <div>
+            <h1 className="text-xl sm:text-2xl font-semibold mb-3">
+              Social Media:
+            </h1>
+            {["FaceBook", "Instagram", "Linkedin", "X"].map((item, index) => (
+              <a
+                key={index}
+                className="block text-lg sm:text-xl font-light"
+                href="#"
+              >
+                {item}
+              </a>
+            ))}
+          </div>
+
+          {/* Menu */}
+          <div>
+            <h1 className="text-xl sm:text-2xl font-semibold mb-3">Menu:</h1>
             {[
               "Home",
               "Services",
@@ -62,13 +79,21 @@ const Footer = () => {
               "Insights",
               "Contact Us",
             ].map((item, index) => (
-              <a key={index} href="#" className="block text-xl font-light">
+              <a
+                key={index}
+                href="#"
+                className="block text-lg sm:text-xl font-light"
+              >
                 {item}
               </a>
             ))}
           </div>
-          <div className="mt-10">
-            <h1 className="text-xl font-semibold  mb-5">Location:</h1>
+
+          {/* Location */}
+          <div>
+            <h1 className="text-xl sm:text-2xl font-semibold mb-3">
+              Location:
+            </h1>
             {[
               "143001 New Preet Nagar",
               "Amritsar, India",
@@ -77,15 +102,17 @@ const Footer = () => {
             ].map((item, index) => (
               <a
                 key={index}
-                className="block text-xl font-light cursor-pointer"
+                className="block text-lg sm:text-xl font-light cursor-pointer"
               >
                 {item}
               </a>
             ))}
           </div>
-          <div className="absolute bottom-5 right-5 text-zinc-400 text-xl font-semibold leading-none tracking-tight">
-            Website by Nitish
-          </div>
+        </div>
+
+        {/* Footer Credit */}
+        <div className="mt-10 lg:absolute lg:bottom-5 lg:right-5 text-zinc-400 text-sm sm:text-lg font-semibold leading-none tracking-tight">
+          Website by Nitish
         </div>
       </div>
     </div>
